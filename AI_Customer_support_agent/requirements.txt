@@ -1,0 +1,9 @@
+langchain
+langgraph
+langsmith
+python-dotenv
+langchain-groq
+langchain-google-genai
+langchain-openai
+langgraph-checkpoint-sqlite
+pydantic
